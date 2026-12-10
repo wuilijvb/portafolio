@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agenda de contactos · Demo web</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/demos.css">
+  <script src="../js/agenda.js" defer></script>
+</head>
+<body class="agenda-demo">
+  <main class="demo-wrap">
+    <a class="back" href="../index.html#proyectos">Volver al portafolio</a>
+    <header><p class="kicker">Demo web · Datos de prueba</p><h1>Agenda de contactos</h1><p>Demostración en el navegador del flujo de la app Android. Los cambios duran mientras esta página esté abierta.</p></header>
+    <div class="demo-grid">
+      <section class="demo-panel" aria-labelledby="directorio">
+        <h2 id="directorio">Directorio</h2>
+        <label for="search">Buscar por nombre</label>
+        <input id="search" type="search" placeholder="Ej. Ana">
+        <ul id="contacts" class="people" aria-label="Contactos de prueba"></ul>
+      </section>
+      <section class="demo-panel" aria-labelledby="form-title">
+        <h2 id="form-title">Nuevo contacto</h2>
+        <form id="agenda-form">
+          <label for="person">Nombre</label>
+          <input id="person" name="nombre" required maxlength="60" placeholder="Nombre completo">
+          <label for="phone">Teléfono</label>
+          <input id="phone" name="telefono" type="tel" required maxlength="24" pattern="[+0-9\s\-]{7,24}" placeholder="000 000 0000">
+          <div class="demo-actions"><button type="submit">Guardar contacto</button><button id="cancel-edit" class="secondary" type="button" hidden>Cancelar</button></div>
+        </form>
+        <p id="agenda-status" class="feedback" role="status"></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

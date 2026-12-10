@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitor de nivel · Simulador</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/demos.css">
+  <script src="../js/nivel.js" defer></script>
+</head>
+<body class="level-demo">
+  <main class="demo-wrap">
+    <a class="back" href="../index.html#proyectos">Volver al portafolio</a>
+    <header><p class="kicker">Simulador · Arduino</p><h1>Monitor de nivel</h1><p>Mueve el control para simular la distancia del sensor al líquido. Una lectura mayor a 15 cm activa la alerta de nivel bajo.</p></header>
+    <div class="demo-grid level-grid">
+      <section class="demo-panel tank-panel" aria-labelledby="tank-title">
+        <h2 id="tank-title">Depósito</h2>
+        <div class="tank" aria-hidden="true"><div class="beam"></div><div id="liquid" class="liquid"></div></div>
+      </section>
+      <section class="demo-panel" aria-labelledby="reading">
+        <h2 id="reading">Lectura del sensor</h2>
+        <p class="reading-value" id="distance-value">11 cm</p>
+        <label for="distance">Distancia al líquido</label>
+        <input type="range" id="distance" min="1" max="32" value="11" aria-describedby="threshold">
+        <p id="threshold" class="helper">Umbral de alerta: 15 cm</p>
+        <label class="check"><input type="checkbox" id="no-echo"> Simular pérdida de señal</label>
+        <p class="state" id="level-state" role="status">Nivel normal · LED apagado</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
