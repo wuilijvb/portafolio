@@ -1,11 +1,23 @@
-# Portafolio de Joel Guillermo Villanueva Bustos
+# Portafolios de Ingeniería en Informática
+
+El [índice de portafolios](https://wuilijvb.github.io/portafolio/) reúne tres sitios de estudiantes del Instituto Tecnológico Superior de Irapuato (ITESI).
+
+| Estudiante | Portafolio |
+| --- | --- |
+| Joel Guillermo Villanueva Bustos | [Ver portafolio de Joel](https://wuilijvb.github.io/portafolio/joel/) |
+| Dora Paulina Díaz Flores | [Ver portafolio de Paulina](https://wuilijvb.github.io/portafolio/paulina/) |
+| Adriana Itzel Lona Valtierra | [Ver portafolio de Adriana](https://wuilijvb.github.io/portafolio/adriana/) |
+
+![Portada con las tarjetas de los tres portafolios](docs/capturas/directorio.webp)
+
+## Portafolio de Joel Guillermo Villanueva Bustos
 
 Portafolio profesional de un estudiante de Ingeniería en Informática del Instituto Tecnológico Superior de Irapuato (ITESI). Presenta proyectos académicos de desarrollo web, aplicaciones móviles y electrónica, además de formación y un CV descargable.
 
-- [Sitio publicado en GitHub Pages](https://wuilijvb.github.io/portafolio/)
+- [Portafolio individual publicado en GitHub Pages](https://wuilijvb.github.io/portafolio/joel/)
 - [CV en PDF](docs/cv-joel-villanueva.pdf)
 
-## Proyectos
+### Proyectos
 
 | Proyecto | Tecnologías | Material |
 | --- | --- | --- |
@@ -15,7 +27,7 @@ Portafolio profesional de un estudiante de Ingeniería en Informática del Insti
 
 Las demostraciones web usan datos ficticios. La captura de Miga corresponde a una venta realizada en una copia de prueba del proyecto PHP.
 
-## Capturas
+### Capturas de Joel
 
 ![Presentación del portafolio y catálogo de proyectos en escritorio](docs/capturas/escritorio.webp)
 
@@ -27,7 +39,8 @@ Las demostraciones web usan datos ficticios. La captura de Miga corresponde a un
 
 ## Estructura y ejecución
 
-- `index.html` reúne la presentación, los proyectos, las habilidades, la formación y el contacto.
+- `index.html` permite elegir entre los tres portafolios.
+- `joel/`, `paulina/` y `adriana/` contienen las páginas individuales.
 - `assets/` contiene las capturas WebP y el icono.
 - `css/` contiene los estilos responsivos del portafolio y las demos.
 - `js/` contiene la validación, el modal y las interacciones de las demos.
@@ -35,7 +48,7 @@ Las demostraciones web usan datos ficticios. La captura de Miga corresponde a un
 - `demos/` contiene las páginas interactivas de los proyectos.
 - `proyectos/` contiene el código académico de la agenda y del monitor.
 
-El portafolio se sirve como HTML, CSS y JavaScript sin dependencias. Puedes abrir `index.html` en un navegador o ejecutar `python -m http.server 8000` desde la raíz y visitar `http://localhost:8000`. GitHub Pages publica la raíz de la rama `main`.
+Los portafolios se sirven como HTML, CSS y JavaScript, sin compilación. Para probar la navegación local, ejecuta `python -m http.server 8000` desde la raíz y visita `http://localhost:8000`. GitHub Pages publica la raíz de la rama `main`.
 
 El formulario valida nombre, correo y mensaje en el navegador y prepara un borrador con `mailto:`. El visitante lo envía desde su aplicación de correo.
 
