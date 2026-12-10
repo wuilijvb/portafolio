@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp3.vistas.AgendaVersion2"
+             Title="Agenda2">
+    <ScrollView>
+        <VerticalStackLayout x:Name="Formulario" Padding="16" Spacing="8">
+            <Label x:Name="Lbl_estado" Text="Consultando configuración..."
+                   HorizontalOptions="Center" />
+            <Button x:Name="Btn_reintentar" Text="Reintentar" IsVisible="False"
+                    Clicked="Reintentar_Clicked" />
+
+            <VerticalStackLayout x:Name="Login" Spacing="8" IsVisible="False">
+                <Label Text="Login" FontSize="30" HorizontalOptions="Center" />
+                <Label Text="Ingrese usuario" />
+                <Entry x:Name="Txt_usuario" Placeholder="Usuario" />
+                <Label Text="Ingrese contraseña" />
+                <Entry x:Name="Txt_password" Placeholder="Contraseña" IsPassword="True" />
+                <Button Text="Entrar" Clicked="Entrar_Clicked" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout x:Name="Agenda" Spacing="8" IsVisible="False">
+                <Label Text="Agenda de contactos" FontSize="22" HorizontalOptions="Center" />
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <Entry x:Name="Txt_id" Placeholder="ID del contacto" Keyboard="Numeric" />
+                    <Button Grid.Column="1" Text="Buscar" Clicked="Buscar_Clicked" />
+                </Grid>
+                <Label x:Name="Lbl_contacto" />
+
+                <Label Text="Ingrese el nombre del contacto" />
+                <Entry x:Name="Txt_nombre" Placeholder="Nombre" MaxLength="100" />
+                <Label Text="Ingrese el teléfono del contacto" />
+                <Entry x:Name="Txt_telefono" Placeholder="Teléfono" Keyboard="Telephone" MaxLength="20" />
+                <Label Text="Ingrese la dirección del contacto" />
+                <Entry x:Name="Txt_direccion" Placeholder="Dirección" MaxLength="100" />
+                <Label Text="Ingrese el correo del contacto" />
+                <Entry x:Name="Txt_correo" Placeholder="Correo" Keyboard="Email" MaxLength="100" />
+                <Entry x:Name="Txt_edad" Placeholder="Edad (opcional)" Keyboard="Numeric" MaxLength="3" />
+
+                <Label x:Name="Lbl_foto" Text="Sin foto" HorizontalOptions="Center" />
+                <Image x:Name="Img_foto" HeightRequest="160" Aspect="AspectFit" IsVisible="False" />
+                <Button Text="Tomar foto" Clicked="Foto_Clicked" />
+                <Button x:Name="Btn_guardar" Text="Guardar" Clicked="Guardar_Clicked" />
+                <Button x:Name="Btn_actualizar" Text="Actualizar" Clicked="Actualizar_Clicked" IsEnabled="False" />
+                <Button x:Name="Btn_eliminar" Text="Eliminar" Clicked="Eliminar_Clicked" IsEnabled="False" />
+                <Button Text="Nuevo contacto" Clicked="Nuevo_Clicked" />
+                <Button Text="Compartir contactos" Clicked="Compartir_Clicked" />
+                <Button Text="Menú" Clicked="Menu_Clicked" />
+                <Button Text="Cerrar sesión" Clicked="Salir_Clicked" />
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
