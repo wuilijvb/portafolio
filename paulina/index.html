@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dora Paulina Díaz Flores — Ingeniería Informática · Datos y Desarrollo Web</title>
+  <meta name="description" content="Portafolio de Dora Paulina Díaz Flores, estudiante de Ingeniería Informática en el ITESI. Bases de datos, análisis de datos con Power BI y desarrollo web con PHP, JavaScript y MySQL.">
+  <meta name="author" content="Dora Paulina Díaz Flores">
+  <meta name="theme-color" content="#b3122e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dora Paulina Díaz Flores — Datos y Desarrollo Web">
+  <meta property="og:description" content="Convierto datos y procesos manuales en sistemas web y reportes claros.">
+  <meta property="og:image" content="assets/img/og-cover.jpg">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Símbolos SVG reutilizables: cereza y huellita -->
+  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+    <symbol id="i-cereza" viewBox="0 0 32 32">
+      <path d="M16 3c-2 5-6 9-9 15M16 3c1 6 3 10 8 13" fill="none" stroke="#3f7d4e" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M16 3c3-1 7 0 9 3-3 1-7 0-9-3Z" fill="#4f9a60"/>
+      <circle cx="8" cy="23" r="6.5" fill="#c8102e"/><circle cx="24" cy="21" r="6.5" fill="#a50d26"/>
+      <circle cx="6" cy="21" r="1.8" fill="#fff" opacity=".7"/><circle cx="22" cy="19" r="1.8" fill="#fff" opacity=".7"/>
+    </symbol>
+    <symbol id="i-huella" viewBox="0 0 32 32">
+      <ellipse cx="16" cy="21" rx="7" ry="6"/><circle cx="7" cy="13" r="3"/><circle cx="12.5" cy="8" r="3"/><circle cx="19.5" cy="8" r="3"/><circle cx="25" cy="13" r="3"/>
+    </symbol>
+  </svg>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="site-header" id="inicio">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="nav__brand" href="#inicio" aria-label="Ir al inicio">
+        <svg class="nav__logo" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M6 14 9 3l9 7h4l9-7 3 11c2 3 3 6 3 9 0 9-8 14-17 14S3 32 3 23c0-3 1-6 3-9Z" fill="#b3122e"/>
+          <text x="20" y="28" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="13" fill="#fff7f2">DP</text>
+        </svg>
+        <span class="nav__brand-text">Dora Díaz</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="sr-only">Abrir menú</span>
+        <span class="nav__bar" aria-hidden="true"></span>
+        <span class="nav__bar" aria-hidden="true"></span>
+      </button>
+      <ul class="nav__menu" id="menu-principal">
+        <li><a class="nav__link" href="#proyectos">Proyectos</a></li>
+        <li><a class="nav__link" href="#habilidades">Habilidades</a></li>
+        <li><a class="nav__link" href="#trayectoria">Trayectoria</a></li>
+        <li><a class="nav__link" href="#contacto">Contacto</a></li>
+        <li><a class="btn btn--small btn--primary" href="docs/CV-Dora-Diaz-Flores.pdf" download>Descargar CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ============================ HERO ============================ -->
+    <section class="hero container" aria-labelledby="hero-titulo">
+      <div class="hero__text">
+        <p class="hero__hello">¡Hola! Soy</p>
+        <h1 class="hero__title" id="hero-titulo">
+          Dora Paulina<br>Díaz Flores
+        </h1>
+        <p class="hero__role">Ingeniería Informática · Bases de datos, análisis de datos y desarrollo web</p>
+        <p class="hero__pitch">
+          Convierto datos y procesos manuales en sistemas web y reportes claros,
+          usando <strong>SQL</strong>, <strong>MySQL</strong>, <strong>PHP</strong>, <strong>JavaScript</strong> y <strong>Power BI</strong>.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="docs/CV-Dora-Diaz-Flores.pdf" download>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Descargar CV (PDF)
+          </a>
+          <a class="btn btn--outline" href="#contacto">Contáctame</a>
+          <a class="btn btn--ghost" href="https://github.com/paulinadf76-bot" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+            GitHub
+          </a>
+        </div>
+        <ul class="hero__facts" aria-label="Datos rápidos">
+          <li><strong>88.5</strong><span>promedio general</span></li>
+          <li><strong>Delfín</strong><span>verano de investigación 2026</span></li>
+          <li><strong>Cisco</strong><span>certificación en redes</span></li>
+        </ul>
+      </div>
+
+      <!-- Ilustración original: gatita con cerezas (sus ojos siguen el cursor) -->
+      <figure class="hero__art">
+        <svg class="cat" viewBox="0 0 360 380" role="img" aria-labelledby="cat-titulo">
+          <title id="cat-titulo">Ilustración de una gatita sentada con un par de cerezas colgando de su oreja</title>
+          <circle cx="180" cy="200" r="165" fill="#f9d6dc"/>
+          <circle cx="300" cy="80" r="10" fill="#c8102e" opacity=".25"/>
+          <circle cx="50" cy="300" r="14" fill="#c8102e" opacity=".18"/>
+          <!-- cola -->
+          <path class="cat__tail" d="M255 330c60 0 85-40 70-80-8-20-30-22-35-6 10 4 16 16 10 30-8 18-30 26-55 26" fill="none" stroke="#2b1a1f" stroke-width="22" stroke-linecap="round"/>
+          <!-- cuerpo -->
+          <path d="M100 345c-10-60 10-120 80-120s90 60 80 120Z" fill="#2b1a1f"/>
+          <ellipse cx="180" cy="300" rx="38" ry="40" fill="#fff7f2"/>
+          <!-- patitas -->
+          <ellipse cx="148" cy="345" rx="24" ry="13" fill="#2b1a1f"/><ellipse cx="212" cy="345" rx="24" ry="13" fill="#2b1a1f"/>
+          <!-- cabeza -->
+          <path d="M98 120 92 40l62 45h52l62-45-6 80c14 18 20 36 20 54 0 52-46 82-102 82S78 226 78 174c0-18 6-36 20-54Z" fill="#2b1a1f"/>
+          <path d="M106 62 112 108 140 88Z M254 62 248 108 220 88Z" fill="#f3a6b4"/>
+          <!-- ojos -->
+          <g class="cat__eye" data-cx="140" data-cy="168">
+            <ellipse cx="140" cy="168" rx="20" ry="22" fill="#fff7f2"/>
+            <circle class="cat__pupil" cx="140" cy="170" r="10" fill="#2b1a1f"/>
+            <circle class="cat__shine" cx="136" cy="164" r="3.5" fill="#fff"/>
+          </g>
+          <g class="cat__eye" data-cx="220" data-cy="168">
+            <ellipse cx="220" cy="168" rx="20" ry="22" fill="#fff7f2"/>
+            <circle class="cat__pupil" cx="220" cy="170" r="10" fill="#2b1a1f"/>
+            <circle class="cat__shine" cx="216" cy="164" r="3.5" fill="#fff"/>
+          </g>
+          <!-- nariz, boca, cachetes -->
+          <path d="M172 198h16l-8 9Z" fill="#f3a6b4"/>
+          <path d="M180 207c0 8-8 12-14 8M180 207c0 8 8 12 14 8" fill="none" stroke="#f3a6b4" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="118" cy="205" rx="14" ry="8" fill="#c8102e" opacity=".35"/>
+          <ellipse cx="242" cy="205" rx="14" ry="8" fill="#c8102e" opacity=".35"/>
+          <!-- bigotes -->
+          <path d="M100 196 60 188M100 206 58 210M260 196l40-8M260 206l42 4" stroke="#fff7f2" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+          <!-- cerezas en la oreja -->
+          <g class="cat__cherries">
+            <path d="M252 52c10 20 14 40 6 62M252 52c18 14 32 34 30 60" fill="none" stroke="#3f7d4e" stroke-width="5" stroke-linecap="round"/>
+            <path d="M252 52c10-12 30-14 42-4-12 10-30 12-42 4Z" fill="#4f9a60"/>
+            <circle cx="256" cy="124" r="18" fill="#c8102e"/><circle cx="284" cy="120" r="18" fill="#a50d26"/>
+            <circle cx="250" cy="118" r="5" fill="#fff" opacity=".7"/><circle cx="278" cy="114" r="5" fill="#fff" opacity=".7"/>
+          </g>
+          <!-- laptop -->
+          <rect x="120" y="262" width="120" height="66" rx="8" fill="#b3122e"/>
+          <rect x="105" y="326" width="150" height="10" rx="5" fill="#8e1029"/>
+          <use href="#i-cereza" x="166" y="280" width="28" height="28"/>
+        </svg>
+      </figure>
+    </section>
+
+    <!-- ========================== PROYECTOS ========================== -->
+    <section class="section container" id="proyectos" aria-labelledby="proyectos-titulo">
+      <header class="section__head">
+        <svg class="section__icon" aria-hidden="true"><use href="#i-cereza"/></svg>
+        <h2 class="section__title" id="proyectos-titulo">Proyectos</h2>
+        <p class="section__intro">Sistemas y estudios académicos donde resolví un problema real. Abre «Ver caso de estudio» para conocer cómo está construido Miga.</p>
+      </header>
+
+      <div class="filters" role="group" aria-label="Filtrar proyectos por área">
+        <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+        <button class="filter" type="button" data-filter="web" aria-pressed="false">Desarrollo</button>
+        <button class="filter" type="button" data-filter="datos" aria-pressed="false">Datos</button>
+        <button class="filter" type="button" data-filter="investigacion" aria-pressed="false">Investigación</button>
+        <button class="filter" type="button" data-filter="diseno" aria-pressed="false">Diseño</button>
+      </div>
+
+      <div class="projects">
+        <!-- Proyecto 1: destacado -->
+        <article class="project project--featured" data-category="web datos">
+          <figure class="project__media">
+            <img src="assets/img/projects/miga.webp" alt="Ilustración del sistema Miga: pantalla de punto de venta con carrito, inventario de panes y gráfica de ventas" width="1200" height="750" loading="lazy" decoding="async">
+          </figure>
+          <div class="project__body">
+            <p class="project__tag">Proyecto destacado · Desarrollo de Aplicaciones Web</p>
+            <h3 class="project__title">Miga — punto de venta e inventario para panadería</h3>
+            <p class="project__desc">
+              Una panadería necesitaba controlar ventas, producción y merma sin libretas.
+              En un equipo de 3 construimos una aplicación cliente-servidor con API REST que registra ventas en caja,
+              actualiza el inventario y avisa cuando un pan está por agotarse.
+            </p>
+            <ul class="badges" aria-label="Tecnologías utilizadas">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>API REST · JSON</li><li>MySQL</li><li>Git</li>
+            </ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--small" type="button" data-modal="modal-miga">Ver caso de estudio</button>
+              <a class="link-icon" href="https://github.com/wuilijvb/Panaderia" target="_blank" rel="noopener noreferrer">Código</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 2: emprendimiento propio -->
+        <article class="project" data-category="diseno">
+          <figure class="project__media">
+            <img src="assets/img/projects/panpaupan.webp" alt="Muestra del sistema de diseño Panpaupan: logotipo con la sílaba pau en rosa frambuesa, paleta de colores de pan y una tarjeta de producto de concha de vainilla" width="1200" height="750" loading="lazy" decoding="async">
+          </figure>
+          <div class="project__body">
+            <p class="project__tag">Emprendimiento propio</p>
+            <h3 class="project__title">Panpaupan — sistema de diseño para mi panadería</h3>
+            <p class="project__desc">
+              Mi panadería necesitaba verse igual en la web, el menú, las bolsas y las redes.
+              Definí su identidad como un sistema de diseño: 13 colores con reglas de uso y contraste, tipografías, espaciado, formas,
+              9 ilustraciones de pan dulce y un patrón de fondo.
+            </p>
+            <ul class="badges" aria-label="Herramientas y conceptos">
+              <li>Sistema de diseño</li><li>Tokens JSON</li><li>UI</li><li>Accesibilidad</li><li>Google Fonts</li>
+            </ul>
+            <div class="project__links">
+              <button class="btn btn--outline btn--small" type="button" data-modal="modal-panpaupan">Ver la marca</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="project" data-category="datos investigacion">
+          <figure class="project__media">
+            <img src="assets/img/projects/ia-empleo.webp" alt="Ilustración de la investigación: gráficas de resultados de encuestas y cuadro FODA" width="1200" height="750" loading="lazy" decoding="async">
+          </figure>
+          <div class="project__body">
+            <h3 class="project__title">Impacto de la IA en el empleo en Guanajuato</h3>
+            <p class="project__desc">
+              ¿Cómo está afectando la automatización a los trabajos del estado? En Taller de Investigación diseñamos y validamos cuestionarios por sector,
+              aplicamos 200 encuestas y construimos un análisis FODA (2023–2026).
+            </p>
+            <ul class="badges" aria-label="Herramientas y métodos">
+              <li>Encuestas</li><li>Análisis de datos</li><li>FODA</li><li>Excel</li>
+            </ul>
+            <div class="project__links">
+              <button class="btn btn--outline btn--small" type="button" data-modal="modal-ia">Detalles</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 4 -->
+        <article class="project" data-category="datos investigacion">
+          <figure class="project__media">
+            <img src="assets/img/projects/power-bi.webp" alt="Ilustración de un tablero de inteligencia de negocios con indicadores, gráfica de barras y gráfica de dona" width="1200" height="750" loading="lazy" decoding="async">
+          </figure>
+          <div class="project__body">
+            <h3 class="project__title">Inteligencia de negocios — Programa Delfín</h3>
+            <p class="project__desc">
+              Durante el 31° Verano de la Investigación estudié cómo la inteligencia de negocios apoya la toma de decisiones en la industria
+              y construí una práctica de visualización en Power BI a partir de datos en Excel.
+            </p>
+            <ul class="badges" aria-label="Herramientas utilizadas">
+              <li>Power BI</li><li>Excel</li><li>Inteligencia de negocios</li>
+            </ul>
+            <div class="project__links">
+              <a class="link-icon" href="https://github.com/paulinadf76-bot" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================== HABILIDADES ========================== -->
+    <section class="section container" id="habilidades" aria-labelledby="habilidades-titulo">
+      <header class="section__head">
+        <svg class="section__icon section__icon--paw" aria-hidden="true"><use href="#i-huella"/></svg>
+        <h2 class="section__title" id="habilidades-titulo">Habilidades</h2>
+        <p class="section__intro">Agrupadas por área y por el uso real que les he dado en proyectos, sin porcentajes inventados.</p>
+      </header>
+
+      <div class="skills">
+        <article class="skills__group">
+          <h3 class="skills__title">Datos y bases de datos</h3>
+          <ul class="chips"><li>SQL</li><li>MySQL</li><li>MariaDB</li><li>MySQL Workbench</li><li>SQLite</li><li>Modelado relacional</li><li>Power BI</li><li>Excel</li></ul>
+        </article>
+        <article class="skills__group">
+          <h3 class="skills__title">Desarrollo web</h3>
+          <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>PHP</li><li>API REST · JSON</li><li>Diseño de interfaces</li></ul>
+        </article>
+        <article class="skills__group">
+          <h3 class="skills__title">Lenguajes y apps</h3>
+          <ul class="chips"><li>C# · .NET MAUI</li><li>Python · Flask</li><li>PHP</li><li>JavaScript</li></ul>
+        </article>
+        <article class="skills__group">
+          <h3 class="skills__title">Redes</h3>
+          <ul class="chips"><li>Direccionamiento IP</li><li>VLAN</li><li>OSPF</li><li>EIGRP</li><li>Cisco</li><li>GNS3</li></ul>
+        </article>
+        <article class="skills__group">
+          <h3 class="skills__title">Herramientas</h3>
+          <ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Visual Studio</li><li>Paquetería Office</li></ul>
+        </article>
+        <article class="skills__group">
+          <h3 class="skills__title">Habilidades profesionales</h3>
+          <ul class="chips"><li>Investigación</li><li>Trabajo en equipo</li><li>Organización</li><li>Aprendizaje autónomo</li><li>Redacción técnica</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================== TRAYECTORIA ========================== -->
+    <section class="section container" id="trayectoria" aria-labelledby="trayectoria-titulo">
+      <header class="section__head">
+        <svg class="section__icon" aria-hidden="true"><use href="#i-cereza"/></svg>
+        <h2 class="section__title" id="trayectoria-titulo">Trayectoria y formación</h2>
+      </header>
+
+      <div class="timeline-wrap">
+        <ol class="timeline">
+          <li class="timeline__item">
+            <p class="timeline__date">2023 — dic 2027</p>
+            <h3 class="timeline__title">Ingeniería Informática</h3>
+            <p class="timeline__place">Instituto Tecnológico Superior de Irapuato (ITESI)</p>
+            <p class="timeline__text">Promedio general de 88.5. Materias destacadas: Tópicos de Base de Datos (98) y Estrategias de Gestión de Servicios de TI (96).</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">Sep 2026</p>
+            <h3 class="timeline__title">Jornada Estatal de Divulgación Científica 2026</h3>
+            <p class="timeline__place">Secretaría de Educación de Guanajuato · Isla 2 “Sinergia STEAM”</p>
+            <p class="timeline__text">Apoyé en la logística del evento recibiendo y organizando a los alumnos en las conferencias. Recibí reconocimiento por mi participación.</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">Mar — jul 2026</p>
+            <h3 class="timeline__title">31° Verano de la Investigación Científica y Tecnológica del Pacífico</h3>
+            <p class="timeline__place">Programa Delfín · modalidad híbrida</p>
+            <p class="timeline__text">Investigación sobre inteligencia de negocios aplicada a la industria, práctica en Power BI e informe final.</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">Feb 2025 — dic 2026</p>
+            <h3 class="timeline__title">Servicio social concluido</h3>
+            <p class="timeline__place">Cuerpo Académico del ITESI</p>
+            <p class="timeline__text">480 horas completadas.</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">2020 — 2023</p>
+            <h3 class="timeline__title">Bachillerato en Humanidades</h3>
+            <p class="timeline__place">Centro de Estudios Superiores de Irapuato (CESI)</p>
+          </li>
+        </ol>
+
+        <aside class="certs" aria-labelledby="certs-titulo">
+          <h3 class="certs__title" id="certs-titulo">Certificaciones</h3>
+          <ul class="certs__list">
+            <li>
+              <span>Direccionamiento de red y solución de problemas básicos</span>
+              <small>Cisco Networking Academy · mayo 2026 · insignia en Credly</small>
+            </li>
+            <li>
+              <span>Programa de becas Crece con Google</span>
+              <small>Coursera · 2023 — 2025</small>
+            </li>
+          </ul>
+          <svg class="certs__cat" viewBox="0 0 120 60" aria-hidden="true">
+            <path d="M10 60c0-25 20-40 50-40s50 15 50 40Z" fill="#2b1a1f"/>
+            <path d="M30 28 26 6l18 12M90 28l4-22-18 12" fill="#2b1a1f"/>
+            <circle cx="46" cy="40" r="5" fill="#fff7f2"/><circle cx="74" cy="40" r="5" fill="#fff7f2"/>
+            <circle cx="46" cy="41" r="2.5" fill="#2b1a1f"/><circle cx="74" cy="41" r="2.5" fill="#2b1a1f"/>
+          </svg>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================== CONTACTO =========================== -->
+    <section class="section container" id="contacto" aria-labelledby="contacto-titulo">
+      <header class="section__head">
+        <svg class="section__icon section__icon--paw" aria-hidden="true"><use href="#i-huella"/></svg>
+        <h2 class="section__title" id="contacto-titulo">Hablemos</h2>
+        <p class="section__intro">Busco prácticas o mi primer puesto como analista de datos, soporte/redes o QA. Estoy abierta a reubicarme, por ejemplo a Querétaro.</p>
+      </header>
+
+      <div class="contact">
+        <!-- Para envío real: crea un formulario gratuito en https://formspree.io y reemplaza TU_ID_FORMSPREE.
+             Mientras tanto, el JavaScript abre el correo del visitante con el mensaje ya escrito. -->
+        <form class="form" id="form-contacto" action="https://formspree.io/f/TU_ID_FORMSPREE" method="POST" novalidate>
+          <div class="form__field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="3" aria-describedby="nombre-error">
+            <p class="form__error" id="nombre-error" aria-live="polite"></p>
+          </div>
+          <div class="form__field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="correo-error">
+            <p class="form__error" id="correo-error" aria-live="polite"></p>
+          </div>
+          <div class="form__field">
+            <label for="asunto">Asunto</label>
+            <select id="asunto" name="asunto" required aria-describedby="asunto-error">
+              <option value="">Selecciona una opción</option>
+              <option>Oferta de empleo o prácticas</option>
+              <option>Proyecto o colaboración</option>
+              <option>Investigación</option>
+              <option>Otro</option>
+            </select>
+            <p class="form__error" id="asunto-error" aria-live="polite"></p>
+          </div>
+          <div class="form__field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required minlength="20" maxlength="1000" aria-describedby="mensaje-error mensaje-contador"></textarea>
+            <div class="form__meta">
+              <p class="form__error" id="mensaje-error" aria-live="polite"></p>
+              <p class="form__counter" id="mensaje-contador">0 / 1000</p>
+            </div>
+          </div>
+          <div class="form__hp" aria-hidden="true">
+            <label for="sitio">No llenar</label>
+            <input id="sitio" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact__links" aria-label="Enlaces profesionales">
+          <a class="contact__card" href="mailto:paulinadf76@gmail.com">
+            <span class="contact__label">Correo</span>
+            <span class="contact__value">paulinadf76@gmail.com</span>
+          </a>
+          <a class="contact__card" href="https://github.com/paulinadf76-bot" target="_blank" rel="noopener noreferrer">
+            <span class="contact__label">GitHub</span>
+            <span class="contact__value">github.com/paulinadf76-bot</span>
+          </a>
+          <!-- Reemplaza con la URL de tu perfil de LinkedIn cuando lo crees -->
+          <a class="contact__card" href="https://www.linkedin.com/in/dora-paulina-diaz-flores" target="_blank" rel="noopener noreferrer">
+            <span class="contact__label">LinkedIn</span>
+            <span class="contact__value">linkedin.com/in/dora-paulina-diaz-flores</span>
+          </a>
+          <p class="contact__note">
+            <svg aria-hidden="true" width="18" height="18"><use href="#i-cereza"/></svg>
+            Irapuato, Guanajuato · Egreso en diciembre de 2027
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="anio">2026</span> Dora Paulina Díaz Flores. Hecho a mano con HTML, CSS, JavaScript y mucho cariño gatuno.</p>
+      <a href="#inicio" class="to-top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- ===================== MODALES ===================== -->
+  <dialog class="modal" id="modal-miga" aria-labelledby="modal-miga-titulo">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-close aria-label="Cerrar caso de estudio">×</button>
+      <p class="project__tag">Caso de estudio</p>
+      <h2 class="modal__title" id="modal-miga-titulo">Miga</h2>
+      <p class="modal__lead">Sistema de punto de venta e inventario para una panadería, desarrollado en equipo de 3 en la materia de Desarrollo de Aplicaciones Web (octubre–noviembre 2026).</p>
+
+      <h3 class="modal__h">Arquitectura del sistema</h3>
+      <div class="arch" role="img" aria-label="Diagrama: el usuario usa el frontend en HTML, CSS y JavaScript; el frontend envía peticiones HTTP a una API REST en PHP que responde en JSON; la API valida, aplica las reglas de negocio y consulta la base de datos MySQL.">
+        <div class="arch__node"><strong>Frontend</strong><span>HTML · CSS · JavaScript</span></div>
+        <div class="arch__arrow" aria-hidden="true">HTTP · JSON</div>
+        <div class="arch__node"><strong>API REST</strong><span>PHP · validaciones · reglas de negocio</span></div>
+        <div class="arch__arrow" aria-hidden="true">SQL</div>
+        <div class="arch__node"><strong>Base de datos</strong><span>MySQL relacional</span></div>
+      </div>
+      <p class="modal__note">El frontend nunca toca la base de datos: todo pasa por la API, que decide qué se guarda y qué se rechaza.</p>
+
+      <h3 class="modal__h">Qué hace</h3>
+      <ul class="modal__list">
+        <li><strong>Ventas en caja:</strong> registro de cada venta y descuento automático del inventario.</li>
+        <li><strong>Producción y merma:</strong> captura de lo que se hornea cada día y del pan que no se vendió.</li>
+        <li><strong>Alertas de existencias bajas:</strong> avisos cuando un producto está por agotarse.</li>
+        <li><strong>Reportes con gráficas</strong> para revisar ventas e inventario.</li>
+      </ul>
+
+      <h3 class="modal__h">Retos y cómo los resolvimos</h3>
+      <ul class="modal__list">
+        <li><strong>Calcular la merma a mano era lento:</strong> propuse automatizar el cálculo y las alertas de stock bajo para que el sistema los genere solo.</li>
+        <li><strong>Comunicación entre capas:</strong> cuando fallaba la conexión entre la interfaz, la API y la base de datos, revisé cada capa paso a paso hasta encontrar la causa.</li>
+        <li><strong>Trabajar tres personas en el mismo código:</strong> nos repartimos módulos e integramos los cambios con Git y GitHub sin pisarnos el trabajo.</li>
+      </ul>
+
+      <h3 class="modal__h">Resultados</h3>
+      <dl class="metrics">
+        <div><dt>Módulos integrados</dt><dd>6</dd></div>
+        <div><dt>Capas de arquitectura</dt><dd>3</dd></div>
+        <div><dt>Integrantes</dt><dd>3</dd></div>
+        <div><dt>Formato de datos</dt><dd>JSON</dd></div>
+      </dl>
+      <p class="modal__note">Módulos: ventas, inventario, producción, merma, alertas y reportes. Actualmente funciona en entorno local.</p>
+
+      <div class="project__links">
+        <a class="btn btn--primary btn--small" href="https://github.com/wuilijvb/Panaderia" target="_blank" rel="noopener noreferrer">Ver repositorio</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="modal-ia" aria-labelledby="modal-ia-titulo">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">×</button>
+      <p class="project__tag">Detalles · Investigación</p>
+      <h2 class="modal__title" id="modal-ia-titulo">IA y empleo en Guanajuato</h2>
+      <h3 class="modal__h">Pregunta de investigación</h3>
+      <p>¿Qué impacto negativo ha tenido la inteligencia artificial en los puestos de trabajo de Guanajuato entre 2023 y 2026?</p>
+      <h3 class="modal__h">Cómo lo hicimos</h3>
+      <ul class="modal__list">
+        <li>Estructuramos un protocolo de investigación formal.</li>
+        <li>Diseñamos y validamos cuestionarios para sectores clave.</li>
+        <li>Depuramos las respuestas y las resumimos en un análisis FODA.</li>
+      </ul>
+      <dl class="metrics">
+        <div><dt>Encuestas aplicadas</dt><dd>200</dd></div>
+        <div><dt>Periodo analizado</dt><dd>2023–26</dd></div>
+      </dl>
+    </div>
+  </dialog>
+  <dialog class="modal" id="modal-panpaupan" aria-labelledby="modal-panpaupan-titulo">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-close aria-label="Cerrar detalles de Panpaupan">×</button>
+      <p class="project__tag">Emprendimiento propio · Diseño</p>
+      <h2 class="modal__title" id="modal-panpaupan-titulo">Pan<span class="ppp-pau">pau</span>pan</h2>
+      <p class="modal__lead">Pan + Pau + pan: el nombre de mi panadería, con Pau en el centro, abrazada por el pan. Su sistema de diseño decide una sola vez colores, letras, espacios y formas, para que todo lo de la marca se vea igual.</p>
+
+      <h3 class="modal__h">Paleta con trabajo asignado</h3>
+      <ul class="swatches" aria-label="Colores principales de la marca">
+        <li><span style="background:#fdf8ec"></span>fondo</li>
+        <li><span style="background:#f5cf5d"></span>mantequilla</li>
+        <li><span style="background:#d8b47c"></span>trigo</li>
+        <li><span style="background:#f4c6cf"></span>fresa</li>
+        <li><span style="background:#b0426a"></span>frambuesa</li>
+        <li><span style="background:#5f7a3a"></span>albahaca</li>
+        <li><span style="background:#4a3826"></span>tinta</li>
+      </ul>
+
+      <h3 class="modal__h">Decisiones de diseño</h3>
+      <ul class="modal__list">
+        <li><strong>Una sola acción principal por pantalla</strong> en color mantequilla («Agregar al pedido»), siempre con texto oscuro.</li>
+        <li><strong>Contraste revisado:</strong> el único rosa que se usa para texto es frambuesa, con contraste de 5:1 sobre el fondo.</li>
+        <li><strong>Tipografías:</strong> Courgette para títulos y nombres de pan; Nunito para precios y descripciones, porque se lee fácil en el celular.</li>
+        <li><strong>Todo en tokens:</strong> colores, espacios (múltiplos de 8 px), radios y sombras tienen nombre y se guardan en JSON, así que un cambio se aplica en todas partes.</li>
+        <li><strong>Ilustraciones propias:</strong> 9 panes dulces (concha, dona, cuernito, oreja, rol de canela, marranito, empanada, polvorón y churro) y un patrón de fondo al 12% de opacidad.</li>
+      </ul>
+
+      <h3 class="modal__h">Resultados</h3>
+      <dl class="metrics">
+        <div><dt>Colores con regla</dt><dd>13</dd></div>
+        <div><dt>Estilos de texto</dt><dd>7</dd></div>
+        <div><dt>Ilustraciones</dt><dd>9</dd></div>
+        <div><dt>Contraste de texto</dt><dd>5:1</dd></div>
+      </dl>
+      <p class="modal__note">También diseñé etiquetas de temporada de Día de Muertos con esta misma marca. Lo siguiente es el logo y la tienda en línea.</p>
+    </div>
+  </dialog>
+</body>
+</html>
