@@ -123,6 +123,8 @@ body:has(.case-dialog[open]) { overflow: hidden; }
 .case-page { max-width: 54rem; }
 .case-page .case-detail { padding-inline: 0; }
 .case-page .section-header { margin-top: 1.4rem; }
+.case-page h1 { margin-top: .35rem; font-size: clamp(2.1rem, 4vw, 3.55rem); letter-spacing: -.058em; }
+.case-page .case-detail h2 { font-size: 1.2rem; margin: 0 0 .52rem; letter-spacing: normal; }
 
 @media (min-width: 37rem) {
   .wrap { width: min(var(--wrap), calc(100% - 3rem)); }

@@ -7,6 +7,7 @@ button, input { font: inherit; }
 button, .back { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
 .level-demo { background: #d8f2ec; --primary: #155e55; --muted: #375b59; --line: #a4d1c8; }
+.miga-demo { background: #f5eade; --primary: #784326; --muted: #614a3d; --line: #dac1ab; }
 .demo-wrap { width: min(54rem, calc(100% - 2rem)); margin-inline: auto; padding-block: 1.1rem 2rem; }
 .back { color: var(--primary); font-size: .875rem; font-weight: 650; text-underline-offset: .22em; }
 .demo-wrap header { margin-block: .85rem 1rem; }
@@ -25,6 +26,7 @@ header p:last-child { color: var(--muted); max-width: 44rem; }
 .person-number, .feedback, .helper { color: var(--muted); font-size: .875rem; }
 button { color: #fff; background: var(--primary); border: 1px solid transparent; border-radius: .38rem; padding: .43rem .65rem; font-size: .875rem; font-weight: 650; }
 button:hover { filter: brightness(.9); }
+button:disabled { opacity: .5; cursor: default; }
 .secondary { background: transparent; color: var(--primary); border-color: var(--line); }
 .demo-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem; margin-top: .85rem; }
 .feedback:not(:empty) { margin-top: .6rem; }

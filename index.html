@@ -29,9 +29,9 @@
   <main id="contenido">
     <section class="wrap hero" aria-labelledby="nombre">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Ingeniería en Informática</p>
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Estudiante de Ingeniería en Informática</p>
         <h1 id="nombre">Joel Guillermo<br>Villanueva Bustos<span class="accent">.</span></h1>
-        <p class="hero-lead">Desarrollo herramientas para ventas, gestión de datos y monitoreo con JavaScript, PHP, C# y Arduino.</p>
+        <p class="hero-lead">Desarrollo aplicaciones para ventas y monitoreo con JavaScript, PHP, C# y Arduino.</p>
         <div class="actions">
           <a class="button button-primary" href="docs/cv-joel-villanueva.pdf" download>
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg>
@@ -61,8 +61,9 @@
             <p>Centraliza la caja y el inventario de una panadería. Al confirmar una venta, registra las partidas y descuenta las existencias.</p>
             <ul class="tags" aria-label="Stack de Miga"><li>PHP</li><li>SQLite</li><li>JavaScript</li></ul>
             <div class="project-actions">
-              <a href="https://github.com/wuilijvb/Panaderia" aria-label="Código de Miga en GitHub">Código</a>
+              <a href="https://github.com/wuilijvb/Panaderia/tree/entrega-planeacion" aria-label="Código de Miga en GitHub">Código</a>
               <a class="case-link" href="docs/miga.html" data-case>Ver caso de estudio</a>
+              <a href="demos/miga.html">Demo de caja</a>
             </div>
           </div>
         </article>
@@ -189,7 +190,7 @@
       <h3>Reto técnico</h3>
       <p>El sistema guarda la venta y descuenta el inventario en una sola transacción. Una clave de idempotencia evita crear otro folio si se reintenta el mismo cobro. El ticket conserva los precios aplicados en ese momento.</p>
       <h3>Resultado del prototipo</h3>
-      <p>La instalación de demostración parte de ocho productos de prueba. El tablero muestra ventas por día y productos más vendidos. Al cancelar una venta, el sistema repone las existencias y revierte los puntos aplicados.</p>
+      <p>Una prueba con ocho productos de catálogo registró un ticket de $20 MXN con dos artículos. El tablero reflejó el importe y una unidad vendida de cada producto.</p>
       <a class="button button-quiet" href="docs/miga.html">Abrir ficha completa</a>
     </div>
   </dialog>

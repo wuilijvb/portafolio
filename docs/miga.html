@@ -11,23 +11,27 @@
   <main class="section wrap case-page">
     <a class="back-link" href="../index.html#proyectos">Volver a proyectos</a>
     <header class="section-header">
-      <div><p class="eyebrow">Aplicación web · Proyecto académico en equipo</p><h2>Miga · Punto de venta</h2></div>
+      <div><p class="eyebrow">Aplicación web · Proyecto académico en equipo</p><h1>Miga · Punto de venta</h1></div>
     </header>
     <img class="project-image" src="../assets/miga.webp" width="840" height="484" alt="Tablero de ventas e inventario de Miga">
     <div class="case-detail">
-      <h3>El problema</h3>
+      <h2>El problema</h2>
       <p>El personal necesita consultar las existencias y cobrar con rapidez. Si se registran las ventas y el inventario por separado, una diferencia en el recuento puede afectar la atención de los siguientes pedidos.</p>
-      <h3>Arquitectura</h3>
+      <h2>Arquitectura</h2>
       <ol class="architecture">
         <li><strong>HTML, CSS y JavaScript</strong><span>Interfaz del catálogo, caja, inventario y reportes.</span></li>
         <li><strong>API JSON en PHP</strong><span>Sesiones, reglas de negocio y totales de venta.</span></li>
         <li><strong>SQLite</strong><span>Catálogo, ventas, partidas y movimientos.</span></li>
       </ol>
-      <h3>Retos técnicos</h3>
+      <h2>Retos técnicos</h2>
       <p>El servidor calcula el total con los precios del catálogo y guarda esos precios en cada partida del ticket. Usa una transacción para guardar la venta y actualizar el inventario. Si se reintenta una solicitud con la misma clave de idempotencia, devuelve el folio de la operación original.</p>
-      <h3>Resultados del prototipo</h3>
-      <p>El sistema de demostración incluye ocho productos y dos gráficos en el tablero. El flujo de caja registra la venta y reduce existencias. El flujo de cancelación repone las unidades y corrige el saldo de puntos del cliente.</p>
-      <a class="button button-primary" href="https://github.com/wuilijvb/Panaderia">Ver código en GitHub</a>
+      <h2>Resultados del prototipo</h2>
+      <p>La instalación de prueba cargó ocho productos. Una venta de un bolillo y una concha generó el ticket #0001 por $20 MXN. El tablero registró una venta completada y mostró una unidad vendida de cada producto.</p>
+      <p>La aplicación completa se ejecuta con PHP y SQLite. En el repositorio están el código y las instrucciones de instalación.</p>
+      <div class="actions">
+        <a class="button button-primary" href="../demos/miga.html">Probar caja de demostración</a>
+        <a class="button button-quiet" href="https://github.com/wuilijvb/Panaderia/tree/entrega-planeacion">Ver código en GitHub</a>
+      </div>
     </div>
   </main>
 </body>
